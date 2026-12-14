@@ -22,7 +22,7 @@ a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:
 .logo{font-family:"Sora",system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;text-decoration:none;display:inline-flex;align-items:flex-end;line-height:1}
 .logo .a{color:var(--purple)}
 .logo .v{color:var(--orange)}
-.logo i{display:inline-block;width:.2em;height:.2em;border-radius:.05em;background:var(--purple);margin:0 0 .1em .07em}
+.logo i{order:2;display:inline-block;width:.8em;height:.8em;margin:0 .09em -.04em;background:var(--ink);-webkit-mask:url(/assets/brand/globe.svg?v=1) center/contain no-repeat;mask:url(/assets/brand/globe.svg?v=1) center/contain no-repeat}.logo .a{order:1}.logo .v{order:3}
 
 header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
 header.top .logo{font-size:26px}
